@@ -55,13 +55,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vignesh2715/Vignesh2715/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vignesh2715/Vignesh2715/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake based on my GitHub contribution graph" src="https://raw.githubusercontent.com/Vignesh2715/Vignesh2715/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+## GitHub stats
 
 <table>
   <tr>
